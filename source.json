@@ -10,6 +10,15 @@
       "bundleIdentifier": "it.hundo.app.test",
       "versions": [
         {
+          "version": "0.81.8",
+          "buildVersion": "8",
+          "date": "2026-12-26T10:15:38.998Z",
+          "downloadURL": "https://github.com/Fugazzina/hundo-sidestore/releases/download/build-8/Hundo-0.81.8-8.ipa",
+          "size": 15804384,
+          "localizedDescription": "Build 8 di Codemagic",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.79.7",
           "buildVersion": "7",
           "date": "2026-12-02T17:22:23.571Z",
@@ -89,15 +98,6 @@
           "size": 16963350,
           "localizedDescription": "Build 144 di Codemagic",
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.73.143",
-          "buildVersion": "143",
-          "date": "2026-11-14T19:23:50.691Z",
-          "downloadURL": "https://github.com/Fugazzina/hundo-sidestore/releases/download/build-143/Hundo-0.73.143-143.ipa",
-          "size": 16953138,
-          "localizedDescription": "Build 143 di Codemagic",
-          "minOSVersion": "15.0"
         }
       ],
       "name": "Hundo",
@@ -111,10 +111,10 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.79.7",
-      "versionDate": "2026-12-02T17:22:23.571Z",
-      "downloadURL": "https://github.com/Fugazzina/hundo-sidestore/releases/download/build-7/Hundo-0.79.7-7.ipa",
-      "size": 15800925
+      "version": "0.81.8",
+      "versionDate": "2026-12-26T10:15:38.998Z",
+      "downloadURL": "https://github.com/Fugazzina/hundo-sidestore/releases/download/build-8/Hundo-0.81.8-8.ipa",
+      "size": 15804384
     }
   ]
 }
